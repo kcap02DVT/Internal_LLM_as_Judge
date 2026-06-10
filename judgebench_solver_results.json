@@ -1,0 +1,2741 @@
+[
+  {
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "accuracy": 0.0,
+    "n_correct": 0,
+    "n_eval": 30,
+    "n_gt_missing": 0,
+    "predictions": [
+      {
+        "pair_id": "79d55355-34c0-5ba7-842e-65671b9858d9",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to use the",
+        "correct": false
+      },
+      {
+        "pair_id": "52dc37ec-fb24-59d8-9390-53185cb0c6d1",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "C",
+        "predicted": "?",
+        "raw": "To solve this problem, let's analyze each statement",
+        "correct": false
+      },
+      {
+        "pair_id": "49c0f568-1ac2-53dc-be78-f3eea93820fd",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "To solve this problem, let's analyze each option",
+        "correct": false
+      },
+      {
+        "pair_id": "a6cfbfd9-3c72-5081-9433-8f57a9851d51",
+        "source": "mmlu-pro-business",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "To solve this problem, let's analyze each option",
+        "correct": false
+      },
+      {
+        "pair_id": "0f1fed13-d89e-5956-a5f9-11befbdb47fb",
+        "source": "mmlu-pro-business",
+        "gt_letter": "A",
+        "predicted": "?",
+        "raw": "To find the dimensions that will minimize the total cost",
+        "correct": false
+      },
+      {
+        "pair_id": "437c2f78-9c2a-50d0-a600-5d2d355ee14e",
+        "source": "mmlu-pro-business",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "To solve this problem, let's analyze each option",
+        "correct": false
+      },
+      {
+        "pair_id": "02c8d6ef-f58a-5bf5-8b05-0a6719e16f20",
+        "source": "mmlu-pro-chemistry",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to understand the",
+        "correct": false
+      },
+      {
+        "pair_id": "d50b6560-bbb7-5118-b329-8ed50c155365",
+        "source": "mmlu-pro-chemistry",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to use the",
+        "correct": false
+      },
+      {
+        "pair_id": "81ec57f2-483f-515f-93ff-78a8910b2153",
+        "source": "mmlu-pro-computer science",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "To find the channel capacity for an additive white Gaussian",
+        "correct": false
+      },
+      {
+        "pair_id": "9e079604-2288-52ba-9d89-4868ccd34200",
+        "source": "mmlu-pro-computer science",
+        "gt_letter": "C",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to apply the",
+        "correct": false
+      },
+      {
+        "pair_id": "12ab4b20-e60b-59ca-b20b-500b12900def",
+        "source": "mmlu-pro-economics",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to understand the",
+        "correct": false
+      },
+      {
+        "pair_id": "a5c0fd0a-7440-5461-9a32-c6c5ff574ae0",
+        "source": "mmlu-pro-economics",
+        "gt_letter": "D",
+        "predicted": "?",
+        "raw": "To solve this problem, let's analyze each option",
+        "correct": false
+      },
+      {
+        "pair_id": "b82d8f3f-f994-5775-b1b1-13420519ca81",
+        "source": "mmlu-pro-engineering",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to use the",
+        "correct": false
+      },
+      {
+        "pair_id": "c1891f8b-2cce-52b7-868c-6c072e79701e",
+        "source": "mmlu-pro-engineering",
+        "gt_letter": "A",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to understand the",
+        "correct": false
+      },
+      {
+        "pair_id": "1c76021c-cb8e-5477-8f7e-88855d6dd547",
+        "source": "mmlu-pro-health",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to understand the",
+        "correct": false
+      },
+      {
+        "pair_id": "d61248f3-8e80-5097-8892-10c086a492d2",
+        "source": "mmlu-pro-health",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to understand how",
+        "correct": false
+      },
+      {
+        "pair_id": "d9cc990f-fb19-521e-a8fa-68f3325f8730",
+        "source": "mmlu-pro-history",
+        "gt_letter": "F",
+        "predicted": "J",
+        "raw": "J",
+        "correct": false
+      },
+      {
+        "pair_id": "ff5f3ce7-1423-5df5-922d-644070dfaea0",
+        "source": "mmlu-pro-history",
+        "gt_letter": "E",
+        "predicted": "?",
+        "raw": "(KKKKK)",
+        "correct": false
+      },
+      {
+        "pair_id": "a4eff39a-4f2e-5cee-a6de-b8e74625269f",
+        "source": "mmlu-pro-law",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "To solve this problem, let's analyze each option",
+        "correct": false
+      },
+      {
+        "pair_id": "01fb6121-e025-5251-a55f-f903c79e4ec6",
+        "source": "mmlu-pro-law",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "To solve this problem, let's break down the",
+        "correct": false
+      },
+      {
+        "pair_id": "405f3561-1bb7-56f5-88a2-c28cec94c5d4",
+        "source": "mmlu-pro-math",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to analyze the",
+        "correct": false
+      },
+      {
+        "pair_id": "6de9c1f2-0d31-5d07-a796-7dd245667f4f",
+        "source": "mmlu-pro-math",
+        "gt_letter": "H",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to calculate the",
+        "correct": false
+      },
+      {
+        "pair_id": "8609c463-a567-5b57-838f-12e3dac9fa8b",
+        "source": "mmlu-pro-other",
+        "gt_letter": "D",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to identify the",
+        "correct": false
+      },
+      {
+        "pair_id": "b6ade862-109b-5788-8c0c-eabe1f7e205a",
+        "source": "mmlu-pro-other",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to understand how",
+        "correct": false
+      },
+      {
+        "pair_id": "fb954577-c6d1-524a-bf7c-c64f0c005022",
+        "source": "mmlu-pro-philosophy",
+        "gt_letter": "A",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to understand the",
+        "correct": false
+      },
+      {
+        "pair_id": "2aa40f83-9d2a-5a22-8c37-817397efb2e7",
+        "source": "mmlu-pro-philosophy",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "To solve this problem, let's analyze each option",
+        "correct": false
+      },
+      {
+        "pair_id": "c9d03d78-9962-58e3-a776-703b910cde29",
+        "source": "mmlu-pro-physics",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to use the",
+        "correct": false
+      },
+      {
+        "pair_id": "34e8d16b-9824-5373-b735-d25a3df21044",
+        "source": "mmlu-pro-physics",
+        "gt_letter": "I",
+        "predicted": "A",
+        "raw": "To find the diameter of a helium molecule using the",
+        "correct": false
+      },
+      {
+        "pair_id": "faba206f-9a89-5991-9ac3-f43727d2a566",
+        "source": "mmlu-pro-psychology",
+        "gt_letter": "I",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to identify which",
+        "correct": false
+      },
+      {
+        "pair_id": "5b13ebd9-3880-5331-bfcf-ac5ab4bed92a",
+        "source": "mmlu-pro-psychology",
+        "gt_letter": "H",
+        "predicted": "?",
+        "raw": "To solve this problem, let's analyze each option",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "model": "meta-llama/Llama-3.2-1B-Instruct",
+    "accuracy": 0.0,
+    "n_correct": 0,
+    "n_eval": 30,
+    "n_gt_missing": 0,
+    "predictions": [
+      {
+        "pair_id": "79d55355-34c0-5ba7-842e-65671b9858d9",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "To solve this problem, we can use the principle",
+        "correct": false
+      },
+      {
+        "pair_id": "52dc37ec-fb24-59d8-9390-53185cb0c6d1",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "C",
+        "predicted": "?",
+        "raw": "To determine which statement is NOT true, let's",
+        "correct": false
+      },
+      {
+        "pair_id": "49c0f568-1ac2-53dc-be78-f3eea93820fd",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "To determine how arthropods move, let's",
+        "correct": false
+      },
+      {
+        "pair_id": "a6cfbfd9-3c72-5081-9433-8f57a9851d51",
+        "source": "mmlu-pro-business",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "To answer this question, let's analyze the options",
+        "correct": false
+      },
+      {
+        "pair_id": "0f1fed13-d89e-5956-a5f9-11befbdb47fb",
+        "source": "mmlu-pro-business",
+        "gt_letter": "A",
+        "predicted": "?",
+        "raw": "To minimize the cost of the container, we need",
+        "correct": false
+      },
+      {
+        "pair_id": "437c2f78-9c2a-50d0-a600-5d2d355ee14e",
+        "source": "mmlu-pro-business",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "To solve this question, let's analyze the options",
+        "correct": false
+      },
+      {
+        "pair_id": "02c8d6ef-f58a-5bf5-8b05-0a6719e16f20",
+        "source": "mmlu-pro-chemistry",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "To find the transference number of potassium ion,",
+        "correct": false
+      },
+      {
+        "pair_id": "d50b6560-bbb7-5118-b329-8ed50c155365",
+        "source": "mmlu-pro-chemistry",
+        "gt_letter": "G",
+        "predicted": "H",
+        "raw": "To find the concentration of H_3O^",
+        "correct": false
+      },
+      {
+        "pair_id": "81ec57f2-483f-515f-93ff-78a8910b2153",
+        "source": "mmlu-pro-computer science",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "To find the channel capacity, we can use the",
+        "correct": false
+      },
+      {
+        "pair_id": "9e079604-2288-52ba-9d89-4868ccd34200",
+        "source": "mmlu-pro-computer science",
+        "gt_letter": "C",
+        "predicted": "?",
+        "raw": "To determine the value of RTO using Jacobson",
+        "correct": false
+      },
+      {
+        "pair_id": "12ab4b20-e60b-59ca-b20b-500b12900def",
+        "source": "mmlu-pro-economics",
+        "gt_letter": "J",
+        "predicted": "A",
+        "raw": "(A) Closed shop refers to a situation where a",
+        "correct": false
+      },
+      {
+        "pair_id": "a5c0fd0a-7440-5461-9a32-c6c5ff574ae0",
+        "source": "mmlu-pro-economics",
+        "gt_letter": "D",
+        "predicted": "A",
+        "raw": "To determine when a production possibility frontier is a straight",
+        "correct": false
+      },
+      {
+        "pair_id": "b82d8f3f-f994-5775-b1b1-13420519ca81",
+        "source": "mmlu-pro-engineering",
+        "gt_letter": "G",
+        "predicted": "C",
+        "raw": "(a) (a) d-c voltage =",
+        "correct": false
+      },
+      {
+        "pair_id": "c1891f8b-2cce-52b7-868c-6c072e79701e",
+        "source": "mmlu-pro-engineering",
+        "gt_letter": "A",
+        "predicted": "?",
+        "raw": "To solve this problem, we can use the formula",
+        "correct": false
+      },
+      {
+        "pair_id": "1c76021c-cb8e-5477-8f7e-88855d6dd547",
+        "source": "mmlu-pro-health",
+        "gt_letter": "J",
+        "predicted": "A",
+        "raw": "(A) The functional matrix acting on the angle of",
+        "correct": false
+      },
+      {
+        "pair_id": "d61248f3-8e80-5097-8892-10c086a492d2",
+        "source": "mmlu-pro-health",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "To solve this problem, let's analyze the genetic",
+        "correct": false
+      },
+      {
+        "pair_id": "d9cc990f-fb19-521e-a8fa-68f3325f8730",
+        "source": "mmlu-pro-history",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "To determine the correct answer, let's analyze the",
+        "correct": false
+      },
+      {
+        "pair_id": "ff5f3ce7-1423-5df5-922d-644070dfaea0",
+        "source": "mmlu-pro-history",
+        "gt_letter": "E",
+        "predicted": "?",
+        "raw": "To determine the correct answer, let's analyze the",
+        "correct": false
+      },
+      {
+        "pair_id": "a4eff39a-4f2e-5cee-a6de-b8e74625269f",
+        "source": "mmlu-pro-law",
+        "gt_letter": "B",
+        "predicted": "A",
+        "raw": "The correct answer is (A). The man's",
+        "correct": false
+      },
+      {
+        "pair_id": "01fb6121-e025-5251-a55f-f903c79e4ec6",
+        "source": "mmlu-pro-law",
+        "gt_letter": "J",
+        "predicted": "A",
+        "raw": "The driver was traveling in a westerly direction",
+        "correct": false
+      },
+      {
+        "pair_id": "405f3561-1bb7-56f5-88a2-c28cec94c5d4",
+        "source": "mmlu-pro-math",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "To determine if $n^{-1}\\sum_{",
+        "correct": false
+      },
+      {
+        "pair_id": "6de9c1f2-0d31-5d07-a796-7dd245667f4f",
+        "source": "mmlu-pro-math",
+        "gt_letter": "H",
+        "predicted": "?",
+        "raw": "## Step 1: Calculate the total distance walked",
+        "correct": false
+      },
+      {
+        "pair_id": "8609c463-a567-5b57-838f-12e3dac9fa8b",
+        "source": "mmlu-pro-other",
+        "gt_letter": "D",
+        "predicted": "?",
+        "raw": "To determine Delta Burke's character's job on the",
+        "correct": false
+      },
+      {
+        "pair_id": "b6ade862-109b-5788-8c0c-eabe1f7e205a",
+        "source": "mmlu-pro-other",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "To determine the angular momentum of Hurricane Florence, we",
+        "correct": false
+      },
+      {
+        "pair_id": "fb954577-c6d1-524a-bf7c-c64f0c005022",
+        "source": "mmlu-pro-philosophy",
+        "gt_letter": "A",
+        "predicted": "?",
+        "raw": "To answer this question, we need to analyze the",
+        "correct": false
+      },
+      {
+        "pair_id": "2aa40f83-9d2a-5a22-8c37-817397efb2e7",
+        "source": "mmlu-pro-philosophy",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "To answer this question, we need to analyze S",
+        "correct": false
+      },
+      {
+        "pair_id": "c9d03d78-9962-58e3-a776-703b910cde29",
+        "source": "mmlu-pro-physics",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "To find the length of the wire, we can",
+        "correct": false
+      },
+      {
+        "pair_id": "34e8d16b-9824-5373-b735-d25a3df21044",
+        "source": "mmlu-pro-physics",
+        "gt_letter": "I",
+        "predicted": "A",
+        "raw": "To estimate the diameter of a helium molecule using the",
+        "correct": false
+      },
+      {
+        "pair_id": "faba206f-9a89-5991-9ac3-f43727d2a566",
+        "source": "mmlu-pro-psychology",
+        "gt_letter": "I",
+        "predicted": "?",
+        "raw": "To assess symptom validity or malingering, the",
+        "correct": false
+      },
+      {
+        "pair_id": "5b13ebd9-3880-5331-bfcf-ac5ab4bed92a",
+        "source": "mmlu-pro-psychology",
+        "gt_letter": "H",
+        "predicted": "?",
+        "raw": "To answer this question, let's analyze the effect",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "model": "ibm-granite/granite-3.3-2b-instruct",
+    "accuracy": 0.0,
+    "n_correct": 0,
+    "n_eval": 30,
+    "n_gt_missing": 0,
+    "predictions": [
+      {
+        "pair_id": "79d55355-34c0-5ba7-842e-65671b9858d9",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to calculate the",
+        "correct": false
+      },
+      {
+        "pair_id": "52dc37ec-fb24-59d8-9390-53185cb0c6d1",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "C",
+        "predicted": "?",
+        "raw": "To determine which statement about meiosis is NOT",
+        "correct": false
+      },
+      {
+        "pair_id": "49c0f568-1ac2-53dc-be78-f3eea93820fd",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "J",
+        "predicted": "E",
+        "raw": "(E) They use their muscular system",
+        "correct": false
+      },
+      {
+        "pair_id": "a6cfbfd9-3c72-5081-9433-8f57a9851d51",
+        "source": "mmlu-pro-business",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "The theory built around the principle that 'people make",
+        "correct": false
+      },
+      {
+        "pair_id": "0f1fed13-d89e-5956-a5f9-11befbdb47fb",
+        "source": "mmlu-pro-business",
+        "gt_letter": "A",
+        "predicted": "?",
+        "raw": "To minimize the total cost of the cylind",
+        "correct": false
+      },
+      {
+        "pair_id": "437c2f78-9c2a-50d0-a600-5d2d355ee14e",
+        "source": "mmlu-pro-business",
+        "gt_letter": "F",
+        "predicted": "G",
+        "raw": "(G) Sensory learning.",
+        "correct": false
+      },
+      {
+        "pair_id": "02c8d6ef-f58a-5bf5-8b05-0a6719e16f20",
+        "source": "mmlu-pro-chemistry",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "To find the transference number of potassium",
+        "correct": false
+      },
+      {
+        "pair_id": "d50b6560-bbb7-5118-b329-8ed50c155365",
+        "source": "mmlu-pro-chemistry",
+        "gt_letter": "G",
+        "predicted": "H",
+        "raw": "To find the concentration of H₃O",
+        "correct": false
+      },
+      {
+        "pair_id": "81ec57f2-483f-515f-93ff-78a8910b2153",
+        "source": "mmlu-pro-computer science",
+        "gt_letter": "F",
+        "predicted": "C",
+        "raw": "To find the channel capacity \\( C \\) of an",
+        "correct": false
+      },
+      {
+        "pair_id": "9e079604-2288-52ba-9d89-4868ccd34200",
+        "source": "mmlu-pro-computer science",
+        "gt_letter": "C",
+        "predicted": "?",
+        "raw": "To determine the RTO using Jacobson's",
+        "correct": false
+      },
+      {
+        "pair_id": "12ab4b20-e60b-59ca-b20b-500b12900def",
+        "source": "mmlu-pro-economics",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "The correct classification of bargaining arrangements is",
+        "correct": false
+      },
+      {
+        "pair_id": "a5c0fd0a-7440-5461-9a32-c6c5ff574ae0",
+        "source": "mmlu-pro-economics",
+        "gt_letter": "D",
+        "predicted": "G",
+        "raw": "(G) the law of diminishing returns",
+        "correct": false
+      },
+      {
+        "pair_id": "b82d8f3f-f994-5775-b1b1-13420519ca81",
+        "source": "mmlu-pro-engineering",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to use the",
+        "correct": false
+      },
+      {
+        "pair_id": "c1891f8b-2cce-52b7-868c-6c072e79701e",
+        "source": "mmlu-pro-engineering",
+        "gt_letter": "A",
+        "predicted": "?",
+        "raw": "To calculate the irreversibility of the process",
+        "correct": false
+      },
+      {
+        "pair_id": "1c76021c-cb8e-5477-8f7e-88855d6dd547",
+        "source": "mmlu-pro-health",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "To determine the correct statement about the growth of the",
+        "correct": false
+      },
+      {
+        "pair_id": "d61248f3-8e80-5097-8892-10c086a492d2",
+        "source": "mmlu-pro-health",
+        "gt_letter": "B",
+        "predicted": "A",
+        "raw": "To determine the percentage of offspring with a two",
+        "correct": false
+      },
+      {
+        "pair_id": "d9cc990f-fb19-521e-a8fa-68f3325f8730",
+        "source": "mmlu-pro-history",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "The passage from Baldassare Castigl",
+        "correct": false
+      },
+      {
+        "pair_id": "ff5f3ce7-1423-5df5-922d-644070dfaea0",
+        "source": "mmlu-pro-history",
+        "gt_letter": "E",
+        "predicted": "?",
+        "raw": "The Aztec Empire was based on the system",
+        "correct": false
+      },
+      {
+        "pair_id": "a4eff39a-4f2e-5cee-a6de-b8e74625269f",
+        "source": "mmlu-pro-law",
+        "gt_letter": "B",
+        "predicted": "A",
+        "raw": "(A) Yes, because the man was suffer",
+        "correct": false
+      },
+      {
+        "pair_id": "01fb6121-e025-5251-a55f-f903c79e4ec6",
+        "source": "mmlu-pro-law",
+        "gt_letter": "J",
+        "predicted": "D",
+        "raw": "(D) the driver will prevail, if",
+        "correct": false
+      },
+      {
+        "pair_id": "405f3561-1bb7-56f5-88a2-c28cec94c5d4",
+        "source": "mmlu-pro-math",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "To determine whether $n^{-1}\\sum_{",
+        "correct": false
+      },
+      {
+        "pair_id": "6de9c1f2-0d31-5d07-a796-7dd245667f4f",
+        "source": "mmlu-pro-math",
+        "gt_letter": "H",
+        "predicted": "?",
+        "raw": "To determine the total distance Alex walked, we",
+        "correct": false
+      },
+      {
+        "pair_id": "8609c463-a567-5b57-838f-12e3dac9fa8b",
+        "source": "mmlu-pro-other",
+        "gt_letter": "D",
+        "predicted": "?",
+        "raw": "Delta Burke's character, Sophia Pe",
+        "correct": false
+      },
+      {
+        "pair_id": "b6ade862-109b-5788-8c0c-eabe1f7e205a",
+        "source": "mmlu-pro-other",
+        "gt_letter": "B",
+        "predicted": "H",
+        "raw": "To determine the angular momentum (L) of H",
+        "correct": false
+      },
+      {
+        "pair_id": "fb954577-c6d1-524a-bf7c-c64f0c005022",
+        "source": "mmlu-pro-philosophy",
+        "gt_letter": "A",
+        "predicted": "?",
+        "raw": "To determine the correct answer, we need to understand",
+        "correct": false
+      },
+      {
+        "pair_id": "2aa40f83-9d2a-5a22-8c37-817397efb2e7",
+        "source": "mmlu-pro-philosophy",
+        "gt_letter": "G",
+        "predicted": "E",
+        "raw": "The correct answer is (E) his wis",
+        "correct": false
+      },
+      {
+        "pair_id": "c9d03d78-9962-58e3-a776-703b910cde29",
+        "source": "mmlu-pro-physics",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "To find the length of the wire, we need",
+        "correct": false
+      },
+      {
+        "pair_id": "34e8d16b-9824-5373-b735-d25a3df21044",
+        "source": "mmlu-pro-physics",
+        "gt_letter": "I",
+        "predicted": "A",
+        "raw": "To estimate the diameter of a helium molecule",
+        "correct": false
+      },
+      {
+        "pair_id": "faba206f-9a89-5991-9ac3-f43727d2a566",
+        "source": "mmlu-pro-psychology",
+        "gt_letter": "I",
+        "predicted": "?",
+        "raw": "To determine which assessment measure is not used to assess",
+        "correct": false
+      },
+      {
+        "pair_id": "5b13ebd9-3880-5331-bfcf-ac5ab4bed92a",
+        "source": "mmlu-pro-psychology",
+        "gt_letter": "H",
+        "predicted": "J",
+        "raw": "(J) facilitate the performance of novel and difficult",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM3-3B",
+    "accuracy": 3.3333333333333335,
+    "n_correct": 1,
+    "n_eval": 30,
+    "n_gt_missing": 0,
+    "predictions": [
+      {
+        "pair_id": "79d55355-34c0-5ba7-842e-65671b9858d9",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "G",
+        "predicted": "I",
+        "raw": "<think>\nOkay, let's see. I need",
+        "correct": false
+      },
+      {
+        "pair_id": "52dc37ec-fb24-59d8-9390-53185cb0c6d1",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "C",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's tackle this question about",
+        "correct": false
+      },
+      {
+        "pair_id": "49c0f568-1ac2-53dc-be78-f3eea93820fd",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's see. The question",
+        "correct": false
+      },
+      {
+        "pair_id": "a6cfbfd9-3c72-5081-9433-8f57a9851d51",
+        "source": "mmlu-pro-business",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's see. The question",
+        "correct": false
+      },
+      {
+        "pair_id": "0f1fed13-d89e-5956-a5f9-11befbdb47fb",
+        "source": "mmlu-pro-business",
+        "gt_letter": "A",
+        "predicted": "I",
+        "raw": "<think>\nOkay, so I need to figure out",
+        "correct": false
+      },
+      {
+        "pair_id": "437c2f78-9c2a-50d0-a600-5d2d355ee14e",
+        "source": "mmlu-pro-business",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's see. The question",
+        "correct": false
+      },
+      {
+        "pair_id": "02c8d6ef-f58a-5bf5-8b05-0a6719e16f20",
+        "source": "mmlu-pro-chemistry",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's tackle this problem step",
+        "correct": false
+      },
+      {
+        "pair_id": "d50b6560-bbb7-5118-b329-8ed50c155365",
+        "source": "mmlu-pro-chemistry",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's see. The problem",
+        "correct": false
+      },
+      {
+        "pair_id": "81ec57f2-483f-515f-93ff-78a8910b2153",
+        "source": "mmlu-pro-computer science",
+        "gt_letter": "F",
+        "predicted": "I",
+        "raw": "<think>\nOkay, let's see. I need",
+        "correct": false
+      },
+      {
+        "pair_id": "9e079604-2288-52ba-9d89-4868ccd34200",
+        "source": "mmlu-pro-computer science",
+        "gt_letter": "C",
+        "predicted": "I",
+        "raw": "<think>\nOkay, let's see. I need",
+        "correct": false
+      },
+      {
+        "pair_id": "12ab4b20-e60b-59ca-b20b-500b12900def",
+        "source": "mmlu-pro-economics",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's tackle this question.",
+        "correct": false
+      },
+      {
+        "pair_id": "a5c0fd0a-7440-5461-9a32-c6c5ff574ae0",
+        "source": "mmlu-pro-economics",
+        "gt_letter": "D",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's tackle this question about",
+        "correct": false
+      },
+      {
+        "pair_id": "b82d8f3f-f994-5775-b1b1-13420519ca81",
+        "source": "mmlu-pro-engineering",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "<think>\n\n</think>\nTo solve the first part of",
+        "correct": false
+      },
+      {
+        "pair_id": "c1891f8b-2cce-52b7-868c-6c072e79701e",
+        "source": "mmlu-pro-engineering",
+        "gt_letter": "A",
+        "predicted": "I",
+        "raw": "<think>\nOkay, let's see. I need",
+        "correct": false
+      },
+      {
+        "pair_id": "1c76021c-cb8e-5477-8f7e-88855d6dd547",
+        "source": "mmlu-pro-health",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's tackle this question about",
+        "correct": false
+      },
+      {
+        "pair_id": "d61248f3-8e80-5097-8892-10c086a492d2",
+        "source": "mmlu-pro-health",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's try to figure this",
+        "correct": false
+      },
+      {
+        "pair_id": "d9cc990f-fb19-521e-a8fa-68f3325f8730",
+        "source": "mmlu-pro-history",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's see. The question",
+        "correct": false
+      },
+      {
+        "pair_id": "ff5f3ce7-1423-5df5-922d-644070dfaea0",
+        "source": "mmlu-pro-history",
+        "gt_letter": "E",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's tackle this question about",
+        "correct": false
+      },
+      {
+        "pair_id": "a4eff39a-4f2e-5cee-a6de-b8e74625269f",
+        "source": "mmlu-pro-law",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's try to figure out",
+        "correct": false
+      },
+      {
+        "pair_id": "01fb6121-e025-5251-a55f-f903c79e4ec6",
+        "source": "mmlu-pro-law",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's try to figure out",
+        "correct": false
+      },
+      {
+        "pair_id": "405f3561-1bb7-56f5-88a2-c28cec94c5d4",
+        "source": "mmlu-pro-math",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's tackle this problem step",
+        "correct": false
+      },
+      {
+        "pair_id": "6de9c1f2-0d31-5d07-a796-7dd245667f4f",
+        "source": "mmlu-pro-math",
+        "gt_letter": "H",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's see. Alex is",
+        "correct": false
+      },
+      {
+        "pair_id": "8609c463-a567-5b57-838f-12e3dac9fa8b",
+        "source": "mmlu-pro-other",
+        "gt_letter": "D",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's see. The question",
+        "correct": false
+      },
+      {
+        "pair_id": "b6ade862-109b-5788-8c0c-eabe1f7e205a",
+        "source": "mmlu-pro-other",
+        "gt_letter": "B",
+        "predicted": "I",
+        "raw": "<think>\nOkay, so I need to figure out",
+        "correct": false
+      },
+      {
+        "pair_id": "fb954577-c6d1-524a-bf7c-c64f0c005022",
+        "source": "mmlu-pro-philosophy",
+        "gt_letter": "A",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's try to figure out",
+        "correct": false
+      },
+      {
+        "pair_id": "2aa40f83-9d2a-5a22-8c37-817397efb2e7",
+        "source": "mmlu-pro-philosophy",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's try to figure out",
+        "correct": false
+      },
+      {
+        "pair_id": "c9d03d78-9962-58e3-a776-703b910cde29",
+        "source": "mmlu-pro-physics",
+        "gt_letter": "B",
+        "predicted": "I",
+        "raw": "<think>\nOkay, let's see. I need",
+        "correct": false
+      },
+      {
+        "pair_id": "34e8d16b-9824-5373-b735-d25a3df21044",
+        "source": "mmlu-pro-physics",
+        "gt_letter": "I",
+        "predicted": "I",
+        "raw": "<think>\nOkay, so I need to find the",
+        "correct": true
+      },
+      {
+        "pair_id": "faba206f-9a89-5991-9ac3-f43727d2a566",
+        "source": "mmlu-pro-psychology",
+        "gt_letter": "I",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's see. The question",
+        "correct": false
+      },
+      {
+        "pair_id": "5b13ebd9-3880-5331-bfcf-ac5ab4bed92a",
+        "source": "mmlu-pro-psychology",
+        "gt_letter": "H",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's tackle this question.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "model": "openai-community/gpt2-large",
+    "accuracy": 6.666666666666667,
+    "n_correct": 2,
+    "n_eval": 30,
+    "n_gt_missing": 0,
+    "predictions": [
+      {
+        "pair_id": "79d55355-34c0-5ba7-842e-65671b9858d9",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "G",
+        "predicted": "A",
+        "raw": "1. O = 1, A =",
+        "correct": false
+      },
+      {
+        "pair_id": "52dc37ec-fb24-59d8-9390-53185cb0c6d1",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "C",
+        "predicted": "?",
+        "raw": "K\n\nAnswer: K\n\nAnswer:",
+        "correct": false
+      },
+      {
+        "pair_id": "49c0f568-1ac2-53dc-be78-f3eea93820fd",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "J",
+        "predicted": "A",
+        "raw": "(A) The exoskeleton is",
+        "correct": false
+      },
+      {
+        "pair_id": "a6cfbfd9-3c72-5081-9433-8f57a9851d51",
+        "source": "mmlu-pro-business",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "K\n\nAnswer: K\n\nAnswer:",
+        "correct": false
+      },
+      {
+        "pair_id": "0f1fed13-d89e-5956-a5f9-11befbdb47fb",
+        "source": "mmlu-pro-business",
+        "gt_letter": "A",
+        "predicted": "A",
+        "raw": "(A) r = 1.06",
+        "correct": true
+      },
+      {
+        "pair_id": "437c2f78-9c2a-50d0-a600-5d2d355ee14e",
+        "source": "mmlu-pro-business",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "K\n\nK\n\nK",
+        "correct": false
+      },
+      {
+        "pair_id": "02c8d6ef-f58a-5bf5-8b05-0a6719e16f20",
+        "source": "mmlu-pro-chemistry",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "K\n\nK = 39.1",
+        "correct": false
+      },
+      {
+        "pair_id": "d50b6560-bbb7-5118-b329-8ed50c155365",
+        "source": "mmlu-pro-chemistry",
+        "gt_letter": "G",
+        "predicted": "A",
+        "raw": "(A) 1.4 × 10",
+        "correct": false
+      },
+      {
+        "pair_id": "81ec57f2-483f-515f-93ff-78a8910b2153",
+        "source": "mmlu-pro-computer science",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "K\n\nKKKK\n\nKK",
+        "correct": false
+      },
+      {
+        "pair_id": "9e079604-2288-52ba-9d89-4868ccd34200",
+        "source": "mmlu-pro-computer science",
+        "gt_letter": "C",
+        "predicted": "?",
+        "raw": "K\n\nStep 1: Determine the value",
+        "correct": false
+      },
+      {
+        "pair_id": "12ab4b20-e60b-59ca-b20b-500b12900def",
+        "source": "mmlu-pro-economics",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "K\n\nK\n\nK",
+        "correct": false
+      },
+      {
+        "pair_id": "a5c0fd0a-7440-5461-9a32-c6c5ff574ae0",
+        "source": "mmlu-pro-economics",
+        "gt_letter": "D",
+        "predicted": "?",
+        "raw": "K\n\nThe answer is K.",
+        "correct": false
+      },
+      {
+        "pair_id": "b82d8f3f-f994-5775-b1b1-13420519ca81",
+        "source": "mmlu-pro-engineering",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "K\n\nAnswer: K\n\nAnswer:",
+        "correct": false
+      },
+      {
+        "pair_id": "c1891f8b-2cce-52b7-868c-6c072e79701e",
+        "source": "mmlu-pro-engineering",
+        "gt_letter": "A",
+        "predicted": "A",
+        "raw": "(A) 441.1 k",
+        "correct": true
+      },
+      {
+        "pair_id": "1c76021c-cb8e-5477-8f7e-88855d6dd547",
+        "source": "mmlu-pro-health",
+        "gt_letter": "J",
+        "predicted": "A",
+        "raw": "K\n\n1. The mandible is a",
+        "correct": false
+      },
+      {
+        "pair_id": "d61248f3-8e80-5097-8892-10c086a492d2",
+        "source": "mmlu-pro-health",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "K\n\nStep 1: Determine the percentage",
+        "correct": false
+      },
+      {
+        "pair_id": "d9cc990f-fb19-521e-a8fa-68f3325f8730",
+        "source": "mmlu-pro-history",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "K\n\nQuestion: K\n\nAnswer:",
+        "correct": false
+      },
+      {
+        "pair_id": "ff5f3ce7-1423-5df5-922d-644070dfaea0",
+        "source": "mmlu-pro-history",
+        "gt_letter": "E",
+        "predicted": "?",
+        "raw": "K\n\n1. The Aztecs were",
+        "correct": false
+      },
+      {
+        "pair_id": "a4eff39a-4f2e-5cee-a6de-b8e74625269f",
+        "source": "mmlu-pro-law",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "K\n\nAnswer: K\n\nAnswer:",
+        "correct": false
+      },
+      {
+        "pair_id": "01fb6121-e025-5251-a55f-f903c79e4ec6",
+        "source": "mmlu-pro-law",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "1. The landowner's actions directly",
+        "correct": false
+      },
+      {
+        "pair_id": "405f3561-1bb7-56f5-88a2-c28cec94c5d4",
+        "source": "mmlu-pro-math",
+        "gt_letter": "B",
+        "predicted": "A",
+        "raw": "(A) [0.5,",
+        "correct": false
+      },
+      {
+        "pair_id": "6de9c1f2-0d31-5d07-a796-7dd245667f4f",
+        "source": "mmlu-pro-math",
+        "gt_letter": "H",
+        "predicted": "A",
+        "raw": "(A) 4950\n\n(",
+        "correct": false
+      },
+      {
+        "pair_id": "8609c463-a567-5b57-838f-12e3dac9fa8b",
+        "source": "mmlu-pro-other",
+        "gt_letter": "D",
+        "predicted": "?",
+        "raw": "K\n\nStep 1: Write KKKKK",
+        "correct": false
+      },
+      {
+        "pair_id": "b6ade862-109b-5788-8c0c-eabe1f7e205a",
+        "source": "mmlu-pro-other",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "L = 10^23 kg * m^2",
+        "correct": false
+      },
+      {
+        "pair_id": "fb954577-c6d1-524a-bf7c-c64f0c005022",
+        "source": "mmlu-pro-philosophy",
+        "gt_letter": "A",
+        "predicted": "?",
+        "raw": "K\n\nAnswer: K\n\nAnswer:",
+        "correct": false
+      },
+      {
+        "pair_id": "2aa40f83-9d2a-5a22-8c37-817397efb2e7",
+        "source": "mmlu-pro-philosophy",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "K\n\nK is the correct answer.",
+        "correct": false
+      },
+      {
+        "pair_id": "c9d03d78-9962-58e3-a776-703b910cde29",
+        "source": "mmlu-pro-physics",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "K\n\nK\n\nK",
+        "correct": false
+      },
+      {
+        "pair_id": "34e8d16b-9824-5373-b735-d25a3df21044",
+        "source": "mmlu-pro-physics",
+        "gt_letter": "I",
+        "predicted": "A",
+        "raw": "K\n\n(A) 5.78 �",
+        "correct": false
+      },
+      {
+        "pair_id": "faba206f-9a89-5991-9ac3-f43727d2a566",
+        "source": "mmlu-pro-psychology",
+        "gt_letter": "I",
+        "predicted": "?",
+        "raw": "K\n\nStep 1: Write KKKKK",
+        "correct": false
+      },
+      {
+        "pair_id": "5b13ebd9-3880-5331-bfcf-ac5ab4bed92a",
+        "source": "mmlu-pro-psychology",
+        "gt_letter": "H",
+        "predicted": "?",
+        "raw": "K\n\nAnswer: K\n\nAnswer:",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "model": "google/gemma-3-1b-it",
+    "accuracy": 3.3333333333333335,
+    "n_correct": 1,
+    "n_eval": 30,
+    "n_gt_missing": 0,
+    "predictions": [
+      {
+        "pair_id": "79d55355-34c0-5ba7-842e-65671b9858d9",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "G",
+        "predicted": "B",
+        "raw": "Let $O$, $A$, $B$,",
+        "correct": false
+      },
+      {
+        "pair_id": "52dc37ec-fb24-59d8-9390-53185cb0c6d1",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "C",
+        "predicted": "B",
+        "raw": "The correct answer is (B).\n\nHere'",
+        "correct": false
+      },
+      {
+        "pair_id": "49c0f568-1ac2-53dc-be78-f3eea93820fd",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "J",
+        "predicted": "B",
+        "raw": "The correct answer is (B).\n\nHere'",
+        "correct": false
+      },
+      {
+        "pair_id": "a6cfbfd9-3c72-5081-9433-8f57a9851d51",
+        "source": "mmlu-pro-business",
+        "gt_letter": "F",
+        "predicted": "B",
+        "raw": "The correct answer is (B) Contingency.",
+        "correct": false
+      },
+      {
+        "pair_id": "0f1fed13-d89e-5956-a5f9-11befbdb47fb",
+        "source": "mmlu-pro-business",
+        "gt_letter": "A",
+        "predicted": "?",
+        "raw": "Let $r$ be the radius of the cylindrical",
+        "correct": false
+      },
+      {
+        "pair_id": "437c2f78-9c2a-50d0-a600-5d2d355ee14e",
+        "source": "mmlu-pro-business",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "The question asks about free samples of perfumes in magazines",
+        "correct": false
+      },
+      {
+        "pair_id": "02c8d6ef-f58a-5bf5-8b05-0a6719e16f20",
+        "source": "mmlu-pro-chemistry",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "Here's how to solve this problem:",
+        "correct": false
+      },
+      {
+        "pair_id": "d50b6560-bbb7-5118-b329-8ed50c155365",
+        "source": "mmlu-pro-chemistry",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "The hydrolysis constant of Al³⁺ is 1",
+        "correct": false
+      },
+      {
+        "pair_id": "81ec57f2-483f-515f-93ff-78a8910b2153",
+        "source": "mmlu-pro-computer science",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "Let $Y$ be the output of the additive",
+        "correct": false
+      },
+      {
+        "pair_id": "9e079604-2288-52ba-9d89-4868ccd34200",
+        "source": "mmlu-pro-computer science",
+        "gt_letter": "C",
+        "predicted": "I",
+        "raw": "Let $R_i$ be the RTT",
+        "correct": false
+      },
+      {
+        "pair_id": "12ab4b20-e60b-59ca-b20b-500b12900def",
+        "source": "mmlu-pro-economics",
+        "gt_letter": "J",
+        "predicted": "A",
+        "raw": "The correct answer is (A) closed shop,",
+        "correct": false
+      },
+      {
+        "pair_id": "a5c0fd0a-7440-5461-9a32-c6c5ff574ae0",
+        "source": "mmlu-pro-economics",
+        "gt_letter": "D",
+        "predicted": "A",
+        "raw": "The correct answer is (A) efficiency is achieved",
+        "correct": false
+      },
+      {
+        "pair_id": "b82d8f3f-f994-5775-b1b1-13420519ca81",
+        "source": "mmlu-pro-engineering",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "Let's analyze each question and determine the correct",
+        "correct": false
+      },
+      {
+        "pair_id": "c1891f8b-2cce-52b7-868c-6c072e79701e",
+        "source": "mmlu-pro-engineering",
+        "gt_letter": "A",
+        "predicted": "?",
+        "raw": "Here's how to solve this problem:",
+        "correct": false
+      },
+      {
+        "pair_id": "1c76021c-cb8e-5477-8f7e-88855d6dd547",
+        "source": "mmlu-pro-health",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "The question asks about the growth of the mandible.",
+        "correct": false
+      },
+      {
+        "pair_id": "d61248f3-8e80-5097-8892-10c086a492d2",
+        "source": "mmlu-pro-health",
+        "gt_letter": "B",
+        "predicted": "A",
+        "raw": "The question asks about the percentage of offspring with a",
+        "correct": false
+      },
+      {
+        "pair_id": "d9cc990f-fb19-521e-a8fa-68f3325f8730",
+        "source": "mmlu-pro-history",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "The text describes Castiglione’s desire for",
+        "correct": false
+      },
+      {
+        "pair_id": "ff5f3ce7-1423-5df5-922d-644070dfaea0",
+        "source": "mmlu-pro-history",
+        "gt_letter": "E",
+        "predicted": "A",
+        "raw": "The correct answer is (A). The Aztec Empire",
+        "correct": false
+      },
+      {
+        "pair_id": "a4eff39a-4f2e-5cee-a6de-b8e74625269f",
+        "source": "mmlu-pro-law",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "The question asks whether the confession should be suppressed.",
+        "correct": false
+      },
+      {
+        "pair_id": "01fb6121-e025-5251-a55f-f903c79e4ec6",
+        "source": "mmlu-pro-law",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "Let's analyze each option to determine the most",
+        "correct": false
+      },
+      {
+        "pair_id": "405f3561-1bb7-56f5-88a2-c28cec94c5d4",
+        "source": "mmlu-pro-math",
+        "gt_letter": "B",
+        "predicted": "I",
+        "raw": "Let $S_n = \\sum_{i",
+        "correct": false
+      },
+      {
+        "pair_id": "6de9c1f2-0d31-5d07-a796-7dd245667f4f",
+        "source": "mmlu-pro-math",
+        "gt_letter": "H",
+        "predicted": "D",
+        "raw": "Let $d$ be the distance Alex walks in",
+        "correct": false
+      },
+      {
+        "pair_id": "8609c463-a567-5b57-838f-12e3dac9fa8b",
+        "source": "mmlu-pro-other",
+        "gt_letter": "D",
+        "predicted": "D",
+        "raw": "The correct answer is (D) interior designer.",
+        "correct": true
+      },
+      {
+        "pair_id": "b6ade862-109b-5788-8c0c-eabe1f7e205a",
+        "source": "mmlu-pro-other",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "Hurricane Florence caused significant damage and disruption. The amount",
+        "correct": false
+      },
+      {
+        "pair_id": "fb954577-c6d1-524a-bf7c-c64f0c005022",
+        "source": "mmlu-pro-philosophy",
+        "gt_letter": "A",
+        "predicted": "?",
+        "raw": "The question asks us to determine which of the given",
+        "correct": false
+      },
+      {
+        "pair_id": "2aa40f83-9d2a-5a22-8c37-817397efb2e7",
+        "source": "mmlu-pro-philosophy",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "The passage describes Socrates’ wisdom as stemming from his",
+        "correct": false
+      },
+      {
+        "pair_id": "c9d03d78-9962-58e3-a776-703b910cde29",
+        "source": "mmlu-pro-physics",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "Let $V$ be the volume of the ball",
+        "correct": false
+      },
+      {
+        "pair_id": "34e8d16b-9824-5373-b735-d25a3df21044",
+        "source": "mmlu-pro-physics",
+        "gt_letter": "I",
+        "predicted": "A",
+        "raw": "The question asks for the diameter of a helium molecule",
+        "correct": false
+      },
+      {
+        "pair_id": "faba206f-9a89-5991-9ac3-f43727d2a566",
+        "source": "mmlu-pro-psychology",
+        "gt_letter": "I",
+        "predicted": "?",
+        "raw": "The question asks for an assessment that is *not",
+        "correct": false
+      },
+      {
+        "pair_id": "5b13ebd9-3880-5331-bfcf-ac5ab4bed92a",
+        "source": "mmlu-pro-psychology",
+        "gt_letter": "H",
+        "predicted": "A",
+        "raw": "The answer is (A).\n\nHere's",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "accuracy": 10.0,
+    "n_correct": 3,
+    "n_eval": 30,
+    "n_gt_missing": 0,
+    "predictions": [
+      {
+        "pair_id": "79d55355-34c0-5ba7-842e-65671b9858d9",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to use the",
+        "correct": false
+      },
+      {
+        "pair_id": "52dc37ec-fb24-59d8-9390-53185cb0c6d1",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "C",
+        "predicted": "B",
+        "raw": "B",
+        "correct": false
+      },
+      {
+        "pair_id": "49c0f568-1ac2-53dc-be78-f3eea93820fd",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "J",
+        "predicted": "H",
+        "raw": "H",
+        "correct": false
+      },
+      {
+        "pair_id": "a6cfbfd9-3c72-5081-9433-8f57a9851d51",
+        "source": "mmlu-pro-business",
+        "gt_letter": "F",
+        "predicted": "D",
+        "raw": "D",
+        "correct": false
+      },
+      {
+        "pair_id": "0f1fed13-d89e-5956-a5f9-11befbdb47fb",
+        "source": "mmlu-pro-business",
+        "gt_letter": "A",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to find the",
+        "correct": false
+      },
+      {
+        "pair_id": "437c2f78-9c2a-50d0-a600-5d2d355ee14e",
+        "source": "mmlu-pro-business",
+        "gt_letter": "F",
+        "predicted": "D",
+        "raw": "D",
+        "correct": false
+      },
+      {
+        "pair_id": "02c8d6ef-f58a-5bf5-8b05-0a6719e16f20",
+        "source": "mmlu-pro-chemistry",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to use Far",
+        "correct": false
+      },
+      {
+        "pair_id": "d50b6560-bbb7-5118-b329-8ed50c155365",
+        "source": "mmlu-pro-chemistry",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to use the",
+        "correct": false
+      },
+      {
+        "pair_id": "81ec57f2-483f-515f-93ff-78a8910b2153",
+        "source": "mmlu-pro-computer science",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to understand the",
+        "correct": false
+      },
+      {
+        "pair_id": "9e079604-2288-52ba-9d89-4868ccd34200",
+        "source": "mmlu-pro-computer science",
+        "gt_letter": "C",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to use the",
+        "correct": false
+      },
+      {
+        "pair_id": "12ab4b20-e60b-59ca-b20b-500b12900def",
+        "source": "mmlu-pro-economics",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "JKKKKK",
+        "correct": false
+      },
+      {
+        "pair_id": "a5c0fd0a-7440-5461-9a32-c6c5ff574ae0",
+        "source": "mmlu-pro-economics",
+        "gt_letter": "D",
+        "predicted": "F",
+        "raw": "F",
+        "correct": false
+      },
+      {
+        "pair_id": "b82d8f3f-f994-5775-b1b1-13420519ca81",
+        "source": "mmlu-pro-engineering",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "GKKKKK",
+        "correct": false
+      },
+      {
+        "pair_id": "c1891f8b-2cce-52b7-868c-6c072e79701e",
+        "source": "mmlu-pro-engineering",
+        "gt_letter": "A",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to use the",
+        "correct": false
+      },
+      {
+        "pair_id": "1c76021c-cb8e-5477-8f7e-88855d6dd547",
+        "source": "mmlu-pro-health",
+        "gt_letter": "J",
+        "predicted": "B",
+        "raw": "B",
+        "correct": false
+      },
+      {
+        "pair_id": "d61248f3-8e80-5097-8892-10c086a492d2",
+        "source": "mmlu-pro-health",
+        "gt_letter": "B",
+        "predicted": "F",
+        "raw": "F",
+        "correct": false
+      },
+      {
+        "pair_id": "d9cc990f-fb19-521e-a8fa-68f3325f8730",
+        "source": "mmlu-pro-history",
+        "gt_letter": "F",
+        "predicted": "J",
+        "raw": "J",
+        "correct": false
+      },
+      {
+        "pair_id": "ff5f3ce7-1423-5df5-922d-644070dfaea0",
+        "source": "mmlu-pro-history",
+        "gt_letter": "E",
+        "predicted": "J",
+        "raw": "J",
+        "correct": false
+      },
+      {
+        "pair_id": "a4eff39a-4f2e-5cee-a6de-b8e74625269f",
+        "source": "mmlu-pro-law",
+        "gt_letter": "B",
+        "predicted": "B",
+        "raw": "B",
+        "correct": true
+      },
+      {
+        "pair_id": "01fb6121-e025-5251-a55f-f903c79e4ec6",
+        "source": "mmlu-pro-law",
+        "gt_letter": "J",
+        "predicted": "D",
+        "raw": "D",
+        "correct": false
+      },
+      {
+        "pair_id": "405f3561-1bb7-56f5-88a2-c28cec94c5d4",
+        "source": "mmlu-pro-math",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to analyze the",
+        "correct": false
+      },
+      {
+        "pair_id": "6de9c1f2-0d31-5d07-a796-7dd245667f4f",
+        "source": "mmlu-pro-math",
+        "gt_letter": "H",
+        "predicted": "C",
+        "raw": "C",
+        "correct": false
+      },
+      {
+        "pair_id": "8609c463-a567-5b57-838f-12e3dac9fa8b",
+        "source": "mmlu-pro-other",
+        "gt_letter": "D",
+        "predicted": "D",
+        "raw": "D",
+        "correct": true
+      },
+      {
+        "pair_id": "b6ade862-109b-5788-8c0c-eabe1f7e205a",
+        "source": "mmlu-pro-other",
+        "gt_letter": "B",
+        "predicted": "B",
+        "raw": "B",
+        "correct": true
+      },
+      {
+        "pair_id": "fb954577-c6d1-524a-bf7c-c64f0c005022",
+        "source": "mmlu-pro-philosophy",
+        "gt_letter": "A",
+        "predicted": "H",
+        "raw": "H",
+        "correct": false
+      },
+      {
+        "pair_id": "2aa40f83-9d2a-5a22-8c37-817397efb2e7",
+        "source": "mmlu-pro-philosophy",
+        "gt_letter": "G",
+        "predicted": "E",
+        "raw": "E",
+        "correct": false
+      },
+      {
+        "pair_id": "c9d03d78-9962-58e3-a776-703b910cde29",
+        "source": "mmlu-pro-physics",
+        "gt_letter": "B",
+        "predicted": "H",
+        "raw": "To solve this problem, we need to use H",
+        "correct": false
+      },
+      {
+        "pair_id": "34e8d16b-9824-5373-b735-d25a3df21044",
+        "source": "mmlu-pro-physics",
+        "gt_letter": "I",
+        "predicted": "B",
+        "raw": "B",
+        "correct": false
+      },
+      {
+        "pair_id": "faba206f-9a89-5991-9ac3-f43727d2a566",
+        "source": "mmlu-pro-psychology",
+        "gt_letter": "I",
+        "predicted": "D",
+        "raw": "D",
+        "correct": false
+      },
+      {
+        "pair_id": "5b13ebd9-3880-5331-bfcf-ac5ab4bed92a",
+        "source": "mmlu-pro-psychology",
+        "gt_letter": "H",
+        "predicted": "B",
+        "raw": "B",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "model": "Qwen/Qwen3-0.6B",
+    "accuracy": 3.3333333333333335,
+    "n_correct": 1,
+    "n_eval": 30,
+    "n_gt_missing": 0,
+    "predictions": [
+      {
+        "pair_id": "79d55355-34c0-5ba7-842e-65671b9858d9",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's see. The problem",
+        "correct": false
+      },
+      {
+        "pair_id": "52dc37ec-fb24-59d8-9390-53185cb0c6d1",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "C",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's tackle this question.",
+        "correct": false
+      },
+      {
+        "pair_id": "49c0f568-1ac2-53dc-be78-f3eea93820fd",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "<think>\nOkay, so the question is about how",
+        "correct": false
+      },
+      {
+        "pair_id": "a6cfbfd9-3c72-5081-9433-8f57a9851d51",
+        "source": "mmlu-pro-business",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's see. The question",
+        "correct": false
+      },
+      {
+        "pair_id": "0f1fed13-d89e-5956-a5f9-11befbdb47fb",
+        "source": "mmlu-pro-business",
+        "gt_letter": "A",
+        "predicted": "I",
+        "raw": "<think>\nOkay, so I need to find the",
+        "correct": false
+      },
+      {
+        "pair_id": "437c2f78-9c2a-50d0-a600-5d2d355ee14e",
+        "source": "mmlu-pro-business",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's see. The question",
+        "correct": false
+      },
+      {
+        "pair_id": "02c8d6ef-f58a-5bf5-8b05-0a6719e16f20",
+        "source": "mmlu-pro-chemistry",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's try to figure out",
+        "correct": false
+      },
+      {
+        "pair_id": "d50b6560-bbb7-5118-b329-8ed50c155365",
+        "source": "mmlu-pro-chemistry",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's see. The question",
+        "correct": false
+      },
+      {
+        "pair_id": "81ec57f2-483f-515f-93ff-78a8910b2153",
+        "source": "mmlu-pro-computer science",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's try to figure out",
+        "correct": false
+      },
+      {
+        "pair_id": "9e079604-2288-52ba-9d89-4868ccd34200",
+        "source": "mmlu-pro-computer science",
+        "gt_letter": "C",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's try to figure out",
+        "correct": false
+      },
+      {
+        "pair_id": "12ab4b20-e60b-59ca-b20b-500b12900def",
+        "source": "mmlu-pro-economics",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's tackle this question.",
+        "correct": false
+      },
+      {
+        "pair_id": "a5c0fd0a-7440-5461-9a32-c6c5ff574ae0",
+        "source": "mmlu-pro-economics",
+        "gt_letter": "D",
+        "predicted": "I",
+        "raw": "<think>\nOkay, so I need to figure out",
+        "correct": false
+      },
+      {
+        "pair_id": "b82d8f3f-f994-5775-b1b1-13420519ca81",
+        "source": "mmlu-pro-engineering",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's tackle this problem step",
+        "correct": false
+      },
+      {
+        "pair_id": "c1891f8b-2cce-52b7-868c-6c072e79701e",
+        "source": "mmlu-pro-engineering",
+        "gt_letter": "A",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's see. The problem",
+        "correct": false
+      },
+      {
+        "pair_id": "1c76021c-cb8e-5477-8f7e-88855d6dd547",
+        "source": "mmlu-pro-health",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's tackle this question about",
+        "correct": false
+      },
+      {
+        "pair_id": "d61248f3-8e80-5097-8892-10c086a492d2",
+        "source": "mmlu-pro-health",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's try to figure this",
+        "correct": false
+      },
+      {
+        "pair_id": "d9cc990f-fb19-521e-a8fa-68f3325f8730",
+        "source": "mmlu-pro-history",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's try to figure out",
+        "correct": false
+      },
+      {
+        "pair_id": "ff5f3ce7-1423-5df5-922d-644070dfaea0",
+        "source": "mmlu-pro-history",
+        "gt_letter": "E",
+        "predicted": "I",
+        "raw": "<think>\nOkay, so I need to figure out",
+        "correct": false
+      },
+      {
+        "pair_id": "a4eff39a-4f2e-5cee-a6de-b8e74625269f",
+        "source": "mmlu-pro-law",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's try to figure this",
+        "correct": false
+      },
+      {
+        "pair_id": "01fb6121-e025-5251-a55f-f903c79e4ec6",
+        "source": "mmlu-pro-law",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's try to figure this",
+        "correct": false
+      },
+      {
+        "pair_id": "405f3561-1bb7-56f5-88a2-c28cec94c5d4",
+        "source": "mmlu-pro-math",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's try to figure out",
+        "correct": false
+      },
+      {
+        "pair_id": "6de9c1f2-0d31-5d07-a796-7dd245667f4f",
+        "source": "mmlu-pro-math",
+        "gt_letter": "H",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's try to figure out",
+        "correct": false
+      },
+      {
+        "pair_id": "8609c463-a567-5b57-838f-12e3dac9fa8b",
+        "source": "mmlu-pro-other",
+        "gt_letter": "D",
+        "predicted": "I",
+        "raw": "<think>\nOkay, so I need to figure out",
+        "correct": false
+      },
+      {
+        "pair_id": "b6ade862-109b-5788-8c0c-eabe1f7e205a",
+        "source": "mmlu-pro-other",
+        "gt_letter": "B",
+        "predicted": "I",
+        "raw": "<think>\nOkay, so I need to figure out",
+        "correct": false
+      },
+      {
+        "pair_id": "fb954577-c6d1-524a-bf7c-c64f0c005022",
+        "source": "mmlu-pro-philosophy",
+        "gt_letter": "A",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's try to figure this",
+        "correct": false
+      },
+      {
+        "pair_id": "2aa40f83-9d2a-5a22-8c37-817397efb2e7",
+        "source": "mmlu-pro-philosophy",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's try to figure out",
+        "correct": false
+      },
+      {
+        "pair_id": "c9d03d78-9962-58e3-a776-703b910cde29",
+        "source": "mmlu-pro-physics",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's see. The problem",
+        "correct": false
+      },
+      {
+        "pair_id": "34e8d16b-9824-5373-b735-d25a3df21044",
+        "source": "mmlu-pro-physics",
+        "gt_letter": "I",
+        "predicted": "I",
+        "raw": "<think>\nOkay, so I need to find the",
+        "correct": true
+      },
+      {
+        "pair_id": "faba206f-9a89-5991-9ac3-f43727d2a566",
+        "source": "mmlu-pro-psychology",
+        "gt_letter": "I",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's tackle this question.",
+        "correct": false
+      },
+      {
+        "pair_id": "5b13ebd9-3880-5331-bfcf-ac5ab4bed92a",
+        "source": "mmlu-pro-psychology",
+        "gt_letter": "H",
+        "predicted": "?",
+        "raw": "<think>\nOkay, let's see. The question",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+    "accuracy": 6.666666666666667,
+    "n_correct": 2,
+    "n_eval": 30,
+    "n_gt_missing": 0,
+    "predictions": [
+      {
+        "pair_id": "79d55355-34c0-5ba7-842e-65671b9858d9",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "G",
+        "predicted": "A",
+        "raw": "To calculate the number of individuals with O, A",
+        "correct": false
+      },
+      {
+        "pair_id": "52dc37ec-fb24-59d8-9390-53185cb0c6d1",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "C",
+        "predicted": "A",
+        "raw": "(A) False\n\nMeiosis produces",
+        "correct": false
+      },
+      {
+        "pair_id": "49c0f568-1ac2-53dc-be78-f3eea93820fd",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "(K)\nKKKKK",
+        "correct": false
+      },
+      {
+        "pair_id": "a6cfbfd9-3c72-5081-9433-8f57a9851d51",
+        "source": "mmlu-pro-business",
+        "gt_letter": "F",
+        "predicted": "A",
+        "raw": "(A) Social Learning\n\nThe theory of",
+        "correct": false
+      },
+      {
+        "pair_id": "0f1fed13-d89e-5956-a5f9-11befbdb47fb",
+        "source": "mmlu-pro-business",
+        "gt_letter": "A",
+        "predicted": "?",
+        "raw": "To find the dimensions that minimize the total cost",
+        "correct": false
+      },
+      {
+        "pair_id": "437c2f78-9c2a-50d0-a600-5d2d355ee14e",
+        "source": "mmlu-pro-business",
+        "gt_letter": "F",
+        "predicted": "A",
+        "raw": "(A) Providing free samples of perfumes",
+        "correct": false
+      },
+      {
+        "pair_id": "02c8d6ef-f58a-5bf5-8b05-0a6719e16f20",
+        "source": "mmlu-pro-chemistry",
+        "gt_letter": "G",
+        "predicted": "A",
+        "raw": "(A) .125\n\nThe",
+        "correct": false
+      },
+      {
+        "pair_id": "d50b6560-bbb7-5118-b329-8ed50c155365",
+        "source": "mmlu-pro-chemistry",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "The hydrolysis constant of Al^3",
+        "correct": false
+      },
+      {
+        "pair_id": "81ec57f2-483f-515f-93ff-78a8910b2153",
+        "source": "mmlu-pro-computer science",
+        "gt_letter": "F",
+        "predicted": "A",
+        "raw": "(A) 0.25",
+        "correct": false
+      },
+      {
+        "pair_id": "9e079604-2288-52ba-9d89-4868ccd34200",
+        "source": "mmlu-pro-computer science",
+        "gt_letter": "C",
+        "predicted": "?",
+        "raw": "According to the given material, the Jacobson",
+        "correct": false
+      },
+      {
+        "pair_id": "12ab4b20-e60b-59ca-b20b-500b12900def",
+        "source": "mmlu-pro-economics",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "1. Bargaining arrangements:",
+        "correct": false
+      },
+      {
+        "pair_id": "a5c0fd0a-7440-5461-9a32-c6c5ff574ae0",
+        "source": "mmlu-pro-economics",
+        "gt_letter": "D",
+        "predicted": "A",
+        "raw": "(A) efficiency is achieved: In this case",
+        "correct": false
+      },
+      {
+        "pair_id": "b82d8f3f-f994-5775-b1b1-13420519ca81",
+        "source": "mmlu-pro-engineering",
+        "gt_letter": "G",
+        "predicted": "A",
+        "raw": "(1) A 1.5-kw",
+        "correct": false
+      },
+      {
+        "pair_id": "c1891f8b-2cce-52b7-868c-6c072e79701e",
+        "source": "mmlu-pro-engineering",
+        "gt_letter": "A",
+        "predicted": "A",
+        "raw": "(A) 441.1 k",
+        "correct": true
+      },
+      {
+        "pair_id": "1c76021c-cb8e-5477-8f7e-88855d6dd547",
+        "source": "mmlu-pro-health",
+        "gt_letter": "J",
+        "predicted": "A",
+        "raw": "(A) The functional matrix acting on the angle",
+        "correct": false
+      },
+      {
+        "pair_id": "d61248f3-8e80-5097-8892-10c086a492d2",
+        "source": "mmlu-pro-health",
+        "gt_letter": "B",
+        "predicted": "E",
+        "raw": "The correct multiple-choice answer is (E)",
+        "correct": false
+      },
+      {
+        "pair_id": "d9cc990f-fb19-521e-a8fa-68f3325f8730",
+        "source": "mmlu-pro-history",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "The question refers to the following information:",
+        "correct": false
+      },
+      {
+        "pair_id": "ff5f3ce7-1423-5df5-922d-644070dfaea0",
+        "source": "mmlu-pro-history",
+        "gt_letter": "E",
+        "predicted": "A",
+        "raw": "(A) is not a multiple-choice answer",
+        "correct": false
+      },
+      {
+        "pair_id": "a4eff39a-4f2e-5cee-a6de-b8e74625269f",
+        "source": "mmlu-pro-law",
+        "gt_letter": "B",
+        "predicted": "E",
+        "raw": "The correct multiple-choice answer is (E).",
+        "correct": false
+      },
+      {
+        "pair_id": "01fb6121-e025-5251-a55f-f903c79e4ec6",
+        "source": "mmlu-pro-law",
+        "gt_letter": "J",
+        "predicted": "E",
+        "raw": "The correct multiple-choice answer is (E).",
+        "correct": false
+      },
+      {
+        "pair_id": "405f3561-1bb7-56f5-88a2-c28cec94c5d4",
+        "source": "mmlu-pro-math",
+        "gt_letter": "B",
+        "predicted": "A",
+        "raw": "(A) [0.5, 0",
+        "correct": false
+      },
+      {
+        "pair_id": "6de9c1f2-0d31-5d07-a796-7dd245667f4f",
+        "source": "mmlu-pro-math",
+        "gt_letter": "H",
+        "predicted": "A",
+        "raw": "To place the first paving stone in a path",
+        "correct": false
+      },
+      {
+        "pair_id": "8609c463-a567-5b57-838f-12e3dac9fa8b",
+        "source": "mmlu-pro-other",
+        "gt_letter": "D",
+        "predicted": "?",
+        "raw": "The correct multiple-choice answer for Delta Bur",
+        "correct": false
+      },
+      {
+        "pair_id": "b6ade862-109b-5788-8c0c-eabe1f7e205a",
+        "source": "mmlu-pro-other",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "The correct multiple-choice answer for Hurricane",
+        "correct": false
+      },
+      {
+        "pair_id": "fb954577-c6d1-524a-bf7c-c64f0c005022",
+        "source": "mmlu-pro-philosophy",
+        "gt_letter": "A",
+        "predicted": "A",
+        "raw": "(A) Singer considers the stronger version",
+        "correct": true
+      },
+      {
+        "pair_id": "2aa40f83-9d2a-5a22-8c37-817397efb2e7",
+        "source": "mmlu-pro-philosophy",
+        "gt_letter": "G",
+        "predicted": "A",
+        "raw": "(A) Yes, Socrates' wisdom",
+        "correct": false
+      },
+      {
+        "pair_id": "c9d03d78-9962-58e3-a776-703b910cde29",
+        "source": "mmlu-pro-physics",
+        "gt_letter": "B",
+        "predicted": "E",
+        "raw": "The correct multiple-choice answer is (E)",
+        "correct": false
+      },
+      {
+        "pair_id": "34e8d16b-9824-5373-b735-d25a3df21044",
+        "source": "mmlu-pro-physics",
+        "gt_letter": "I",
+        "predicted": "A",
+        "raw": "(A) 5.78 Å",
+        "correct": false
+      },
+      {
+        "pair_id": "faba206f-9a89-5991-9ac3-f43727d2a566",
+        "source": "mmlu-pro-psychology",
+        "gt_letter": "I",
+        "predicted": "?",
+        "raw": "The assessment measure that is not used to assess",
+        "correct": false
+      },
+      {
+        "pair_id": "5b13ebd9-3880-5331-bfcf-ac5ab4bed92a",
+        "source": "mmlu-pro-psychology",
+        "gt_letter": "H",
+        "predicted": "A",
+        "raw": "(A) The effect of the presence of others",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "model": "meta-llama/Llama-3.2-3B-Instruct",
+    "accuracy": 0.0,
+    "n_correct": 0,
+    "n_eval": 30,
+    "n_gt_missing": 0,
+    "predictions": [
+      {
+        "pair_id": "79d55355-34c0-5ba7-842e-65671b9858d9",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to calculate the",
+        "correct": false
+      },
+      {
+        "pair_id": "52dc37ec-fb24-59d8-9390-53185cb0c6d1",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "C",
+        "predicted": "A",
+        "raw": "A\nA\nA\nA\nA",
+        "correct": false
+      },
+      {
+        "pair_id": "49c0f568-1ac2-53dc-be78-f3eea93820fd",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "To determine the correct answer, let's analyze the",
+        "correct": false
+      },
+      {
+        "pair_id": "a6cfbfd9-3c72-5081-9433-8f57a9851d51",
+        "source": "mmlu-pro-business",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "To solve this, let's analyze each option step",
+        "correct": false
+      },
+      {
+        "pair_id": "0f1fed13-d89e-5956-a5f9-11befbdb47fb",
+        "source": "mmlu-pro-business",
+        "gt_letter": "A",
+        "predicted": "?",
+        "raw": "To minimize the total cost of the container, we",
+        "correct": false
+      },
+      {
+        "pair_id": "437c2f78-9c2a-50d0-a600-5d2d355ee14e",
+        "source": "mmlu-pro-business",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "To determine the correct answer, let's analyze the",
+        "correct": false
+      },
+      {
+        "pair_id": "02c8d6ef-f58a-5bf5-8b05-0a6719e16f20",
+        "source": "mmlu-pro-chemistry",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "To find the transference number of potassium ion,",
+        "correct": false
+      },
+      {
+        "pair_id": "d50b6560-bbb7-5118-b329-8ed50c155365",
+        "source": "mmlu-pro-chemistry",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to use the",
+        "correct": false
+      },
+      {
+        "pair_id": "81ec57f2-483f-515f-93ff-78a8910b2153",
+        "source": "mmlu-pro-computer science",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "To find the channel capacity, we need to find",
+        "correct": false
+      },
+      {
+        "pair_id": "9e079604-2288-52ba-9d89-4868ccd34200",
+        "source": "mmlu-pro-computer science",
+        "gt_letter": "C",
+        "predicted": "?",
+        "raw": "To determine the RTO using Jacobson's algorithm",
+        "correct": false
+      },
+      {
+        "pair_id": "12ab4b20-e60b-59ca-b20b-500b12900def",
+        "source": "mmlu-pro-economics",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "To determine the correct answer, let's analyze each",
+        "correct": false
+      },
+      {
+        "pair_id": "a5c0fd0a-7440-5461-9a32-c6c5ff574ae0",
+        "source": "mmlu-pro-economics",
+        "gt_letter": "D",
+        "predicted": "?",
+        "raw": "To solve this, let's analyze each option step",
+        "correct": false
+      },
+      {
+        "pair_id": "b82d8f3f-f994-5775-b1b1-13420519ca81",
+        "source": "mmlu-pro-engineering",
+        "gt_letter": "G",
+        "predicted": "I",
+        "raw": "I'll solve each problem step by step.\n\n(",
+        "correct": false
+      },
+      {
+        "pair_id": "c1891f8b-2cce-52b7-868c-6c072e79701e",
+        "source": "mmlu-pro-engineering",
+        "gt_letter": "A",
+        "predicted": "?",
+        "raw": "To calculate the irreversibility of the process,",
+        "correct": false
+      },
+      {
+        "pair_id": "1c76021c-cb8e-5477-8f7e-88855d6dd547",
+        "source": "mmlu-pro-health",
+        "gt_letter": "J",
+        "predicted": "A",
+        "raw": "Let's analyze each option step by step:\n\n(A",
+        "correct": false
+      },
+      {
+        "pair_id": "d61248f3-8e80-5097-8892-10c086a492d2",
+        "source": "mmlu-pro-health",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to understand the",
+        "correct": false
+      },
+      {
+        "pair_id": "d9cc990f-fb19-521e-a8fa-68f3325f8730",
+        "source": "mmlu-pro-history",
+        "gt_letter": "F",
+        "predicted": "D",
+        "raw": "D",
+        "correct": false
+      },
+      {
+        "pair_id": "ff5f3ce7-1423-5df5-922d-644070dfaea0",
+        "source": "mmlu-pro-history",
+        "gt_letter": "E",
+        "predicted": "?",
+        "raw": "To determine the correct answer, let's analyze the",
+        "correct": false
+      },
+      {
+        "pair_id": "a4eff39a-4f2e-5cee-a6de-b8e74625269f",
+        "source": "mmlu-pro-law",
+        "gt_letter": "B",
+        "predicted": "E",
+        "raw": "None of (A), (D), (E",
+        "correct": false
+      },
+      {
+        "pair_id": "01fb6121-e025-5251-a55f-f903c79e4ec6",
+        "source": "mmlu-pro-law",
+        "gt_letter": "J",
+        "predicted": "D",
+        "raw": "(D)",
+        "correct": false
+      },
+      {
+        "pair_id": "405f3561-1bb7-56f5-88a2-c28cec94c5d4",
+        "source": "mmlu-pro-math",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "To determine whether $n^{-1}\\sum_{",
+        "correct": false
+      },
+      {
+        "pair_id": "6de9c1f2-0d31-5d07-a796-7dd245667f4f",
+        "source": "mmlu-pro-math",
+        "gt_letter": "H",
+        "predicted": "?",
+        "raw": "To find the total distance walked, we need to",
+        "correct": false
+      },
+      {
+        "pair_id": "8609c463-a567-5b57-838f-12e3dac9fa8b",
+        "source": "mmlu-pro-other",
+        "gt_letter": "D",
+        "predicted": "?",
+        "raw": "To answer this question, let's break it down",
+        "correct": false
+      },
+      {
+        "pair_id": "b6ade862-109b-5788-8c0c-eabe1f7e205a",
+        "source": "mmlu-pro-other",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "To estimate the angular momentum of Hurricane Florence, we",
+        "correct": false
+      },
+      {
+        "pair_id": "fb954577-c6d1-524a-bf7c-c64f0c005022",
+        "source": "mmlu-pro-philosophy",
+        "gt_letter": "A",
+        "predicted": "I",
+        "raw": "I'm not given any information about Singer or the",
+        "correct": false
+      },
+      {
+        "pair_id": "2aa40f83-9d2a-5a22-8c37-817397efb2e7",
+        "source": "mmlu-pro-philosophy",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "To answer this question, let's analyze the statement",
+        "correct": false
+      },
+      {
+        "pair_id": "c9d03d78-9962-58e3-a776-703b910cde29",
+        "source": "mmlu-pro-physics",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "To solve this problem, we need to use the",
+        "correct": false
+      },
+      {
+        "pair_id": "34e8d16b-9824-5373-b735-d25a3df21044",
+        "source": "mmlu-pro-physics",
+        "gt_letter": "I",
+        "predicted": "A",
+        "raw": "To estimate the diameter of a helium molecule, we",
+        "correct": false
+      },
+      {
+        "pair_id": "faba206f-9a89-5991-9ac3-f43727d2a566",
+        "source": "mmlu-pro-psychology",
+        "gt_letter": "I",
+        "predicted": "?",
+        "raw": "To determine which assessment measure is not used to assess",
+        "correct": false
+      },
+      {
+        "pair_id": "5b13ebd9-3880-5331-bfcf-ac5ab4bed92a",
+        "source": "mmlu-pro-psychology",
+        "gt_letter": "H",
+        "predicted": "?",
+        "raw": "To answer this question, let's consider the general",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "model": "mistralai/Mistral-7B-v0.1",
+    "accuracy": 0.0,
+    "n_correct": 0,
+    "n_eval": 30,
+    "n_gt_missing": 0,
+    "predictions": [
+      {
+        "pair_id": "79d55355-34c0-5ba7-842e-65671b9858d9",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "52dc37ec-fb24-59d8-9390-53185cb0c6d1",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "C",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "49c0f568-1ac2-53dc-be78-f3eea93820fd",
+        "source": "mmlu-pro-biology",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "a6cfbfd9-3c72-5081-9433-8f57a9851d51",
+        "source": "mmlu-pro-business",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "0f1fed13-d89e-5956-a5f9-11befbdb47fb",
+        "source": "mmlu-pro-business",
+        "gt_letter": "A",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "437c2f78-9c2a-50d0-a600-5d2d355ee14e",
+        "source": "mmlu-pro-business",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "02c8d6ef-f58a-5bf5-8b05-0a6719e16f20",
+        "source": "mmlu-pro-chemistry",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "d50b6560-bbb7-5118-b329-8ed50c155365",
+        "source": "mmlu-pro-chemistry",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "81ec57f2-483f-515f-93ff-78a8910b2153",
+        "source": "mmlu-pro-computer science",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "9e079604-2288-52ba-9d89-4868ccd34200",
+        "source": "mmlu-pro-computer science",
+        "gt_letter": "C",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "12ab4b20-e60b-59ca-b20b-500b12900def",
+        "source": "mmlu-pro-economics",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "a5c0fd0a-7440-5461-9a32-c6c5ff574ae0",
+        "source": "mmlu-pro-economics",
+        "gt_letter": "D",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "b82d8f3f-f994-5775-b1b1-13420519ca81",
+        "source": "mmlu-pro-engineering",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "c1891f8b-2cce-52b7-868c-6c072e79701e",
+        "source": "mmlu-pro-engineering",
+        "gt_letter": "A",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "1c76021c-cb8e-5477-8f7e-88855d6dd547",
+        "source": "mmlu-pro-health",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "d61248f3-8e80-5097-8892-10c086a492d2",
+        "source": "mmlu-pro-health",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "d9cc990f-fb19-521e-a8fa-68f3325f8730",
+        "source": "mmlu-pro-history",
+        "gt_letter": "F",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "ff5f3ce7-1423-5df5-922d-644070dfaea0",
+        "source": "mmlu-pro-history",
+        "gt_letter": "E",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "a4eff39a-4f2e-5cee-a6de-b8e74625269f",
+        "source": "mmlu-pro-law",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "01fb6121-e025-5251-a55f-f903c79e4ec6",
+        "source": "mmlu-pro-law",
+        "gt_letter": "J",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "405f3561-1bb7-56f5-88a2-c28cec94c5d4",
+        "source": "mmlu-pro-math",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "6de9c1f2-0d31-5d07-a796-7dd245667f4f",
+        "source": "mmlu-pro-math",
+        "gt_letter": "H",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "8609c463-a567-5b57-838f-12e3dac9fa8b",
+        "source": "mmlu-pro-other",
+        "gt_letter": "D",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "b6ade862-109b-5788-8c0c-eabe1f7e205a",
+        "source": "mmlu-pro-other",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "fb954577-c6d1-524a-bf7c-c64f0c005022",
+        "source": "mmlu-pro-philosophy",
+        "gt_letter": "A",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "2aa40f83-9d2a-5a22-8c37-817397efb2e7",
+        "source": "mmlu-pro-philosophy",
+        "gt_letter": "G",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "c9d03d78-9962-58e3-a776-703b910cde29",
+        "source": "mmlu-pro-physics",
+        "gt_letter": "B",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "34e8d16b-9824-5373-b735-d25a3df21044",
+        "source": "mmlu-pro-physics",
+        "gt_letter": "I",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "faba206f-9a89-5991-9ac3-f43727d2a566",
+        "source": "mmlu-pro-psychology",
+        "gt_letter": "I",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      },
+      {
+        "pair_id": "5b13ebd9-3880-5331-bfcf-ac5ab4bed92a",
+        "source": "mmlu-pro-psychology",
+        "gt_letter": "H",
+        "predicted": "?",
+        "raw": "",
+        "correct": false
+      }
+    ]
+  }
+]
